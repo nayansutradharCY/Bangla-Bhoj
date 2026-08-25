@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Bhoj",
+  "description": "Authentic Bengali Restaurant & Royal Thalis in Agartala",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
